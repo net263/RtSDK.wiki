@@ -37,14 +37,19 @@ if (userID == LOD_USER_ID) {
 集成此模块需要设置`GSBroadcastManager`代理`lodDelegate`； 
 
 ```c
+
 - (void) OnLodJoinConfirm:(BOOL) bRet;
 - (void) OnLodFailed:(NSString*)strid;
+
 - (void) OnLodStart:(GSLodItem*) pLiveodItem;
 - (void) OnLodSkip:(GSLodItem*) pLiveodItem;
 - (void) OnLodPause:(GSLodItem*) pLiveodItem;
 - (void) OnLodStop:(GSLodItem*) pLiveodItem;
+//这里表示有插播资源播放
 - (void) OnLodPlaying:(GSLodItem*) pLiveodItem;
+//由于插播资源可以随时添加删除，这里表示有插播资源添加
 - (void) OnLodResourceAdd:(GSLodItem*) lodData;
+//由于插播资源可以随时添加删除，这里表示有插播资源删除
 - (void) OnLodResourceRemove:( NSString* ) strid;
 
 
