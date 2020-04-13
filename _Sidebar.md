@@ -23,7 +23,7 @@
 * [用户状态 Users](https://github.com/net263/RtSDK/wiki/%E7%94%A8%E6%88%B7%E7%8A%B6%E6%80%81-Users)
 * [点名 Rollcall](https://github.com/net263/RtSDK/wiki/%E7%82%B9%E5%90%8D-Rollcall)
 * [举手 Handup](https://github.com/net263/RtSDK/wiki/%E4%B8%BE%E6%89%8B-Handup)
-# [点赞勋章 Favour and Medal](https://github.com/net263/RtSDK/wiki/%E7%82%B9%E8%B5%9E%E5%8B%8B%E7%AB%A0-Favour-and-Medal)
+* [点赞勋章 Favour and Medal](https://github.com/net263/RtSDK/wiki/%E7%82%B9%E8%B5%9E%E5%8B%8B%E7%AB%A0-Favour-and-Medal)
 * [日志上传 Diagnosis](https://github.com/net263/RtSDK/wiki/%E6%97%A5%E5%BF%97%E4%B8%8A%E4%BC%A0-Diagnosis)
 * [Web布局回调](https://github.com/net263/RtSDK/wiki/Web%E5%B8%83%E5%B1%80%E5%9B%9E%E8%B0%83)
 
