@@ -1,7 +1,7 @@
 ## SDK介绍
 
 * [RtSDK介绍](https://github.com/net263/RtSDK/wiki/RtSDK%E4%BB%8B%E7%BB%8D)
-
+* [版本记录](https://github.com/net263/RtSDK/wiki/%E7%89%88%E6%9C%AC%E8%AE%B0%E5%BD%95)
 
 ## 如何开始
 * [进入直播](https://github.com/net263/RtSDK/wiki/%E8%BF%9B%E5%85%A5%E7%9B%B4%E6%92%AD)
