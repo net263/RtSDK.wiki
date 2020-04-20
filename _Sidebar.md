@@ -4,6 +4,7 @@
 * [版本记录](https://github.com/net263/RtSDK/wiki/%E7%89%88%E6%9C%AC%E8%AE%B0%E5%BD%95)
 
 ## 如何开始
+* [工程配置](https://github.com/net263/RtSDK/wiki/%E5%B7%A5%E7%A8%8B%E9%85%8D%E7%BD%AE)
 * [进入直播](https://github.com/net263/RtSDK/wiki/%E8%BF%9B%E5%85%A5%E7%9B%B4%E6%92%AD)
 * [相关回调](https://github.com/net263/RtSDK/wiki/%E7%9B%B8%E5%85%B3%E5%9B%9E%E8%B0%83)
 * [流程图](https://github.com/net263/RtSDK/wiki/%E6%B5%81%E7%A8%8B%E5%9B%BE)
