@@ -229,7 +229,9 @@ typedef NS_ENUM(NSUInteger, GSVideoViewContentMode){
 - (void)broadcastManager:(GSBroadcastManager*)manager didUserJoinVideo:(GSUserInfo *)userInfo
 ```
 
-此时`A`和`B`都会在此回调中返回
+此时`A`和`B`都会在此回调中返回，你可以在此回调中订阅你需要显示的用户
+
+订阅接口为`- (BOOL)displayVideo:(long long)userID`
 
 4.某一路摄像头视频被激活
 
@@ -239,9 +241,9 @@ typedef NS_ENUM(NSUInteger, GSVideoViewContentMode){
 
 此时`B`的`UserInfo`会在此回调返回，而`A`不会（由于历史原因，这个返回会重复调用1次，用户可以自行过滤）。
 
-此时我们需要订阅该路视频，订阅视频表示将会收到该路视频的数据回调
+此时我们需要`订阅该路`视频，订阅视频表示将会收到该路视频的数据回调
 
-订阅接口为`- (BOOL)displayVideo:(long long)userID`，对于自己的视频被激活，我们一般不需要订阅，只需要显示本地预览。
+订阅接口为`- (BOOL)displayVideo:(long long)userID`，对于自己的视频被激活，我们不需要订阅，只需要显示本地预览,本地预览参考`GSBroadcastManager`的`preview`属性。
 
 5.某个用户退出视频
 
